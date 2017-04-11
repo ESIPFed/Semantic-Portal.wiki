@@ -1,0 +1,1 @@
+The ESIP Semantic Portal uses a BioPortal virtual application of version : .
