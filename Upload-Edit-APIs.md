@@ -7,3 +7,4 @@ Note: The ESIP Semantic Portal is NOT an ontology editor.  For creating ontologi
 
 ### API
 One can interact with the Semantic Portal using the REST API.  Make sure you supply your public key.
+(Forthcoming)
