@@ -6,7 +6,7 @@ Anybody can
 [browse the ontology list](https://github.com/ESIPFed/Semantic-Portal/tree/master/Images/browse.jpeg) stored in the portal, see some statistics, and read a brief description of each ontology.  The named links from this list can be used to reach the ontologies of interest.
 
 ### Login 
-A user can create their own login which is needed to upload their own ontologies.  Interaction with the portal’s APIs requires the use of a Public Key (PKI) in addition.  Documentation for how to use the APIs is available on the [Bioportal documentation](http://data.bioontology.org/documentation)
+A user can create their own login which is needed to upload their own ontologies.  Interaction with the portal’s APIs requires the use of a Public Key (PKI) in addition.  Documentation for how to use the APIs is available on the [Bioportal documentation](http://data.bioontology.org/documentation).  In addition, we have some documentation  [Here](https://github.com/esipfed/semantic-portal/wiki/upload-edit-apis)
 
 
 Visit an ontology 
