@@ -19,7 +19,6 @@ The script is available at https://github.com/ESIPFed/Semantic-Portal/blob/maste
 
 2. Obtain all the classes within an Ontology
 We can use the API to get a list of classes associated with a specific ontology. The script can be found at https://github.com/ESIPFed/Semantic-Portal/blob/master/api_examples/get_labels.py
-
 This script requires the user to choose the name of the ontology in the code. Users can modify it to match the acronym of the Ontology they wish to find the classes of.
 
 3. Classes Search
@@ -29,5 +28,4 @@ This script also requires the user to change the name of the variable to the cla
 
 4. Annotate Text
 We can also use the API to annotate text provided by the user. This tool parses the text provided by the user and obtains the classes present in it along with the relevant ontologies.
-
 The script is located at https://github.com/ESIPFed/Semantic-Portal/blob/master/api_examples/annotate_text.py
